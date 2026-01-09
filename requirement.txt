@@ -1,0 +1,4 @@
+Node.js >= 18
+Playwright @playwright/test
+JavaScript
+API REST
